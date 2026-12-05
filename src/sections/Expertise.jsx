@@ -1,0 +1,6 @@
+import React from 'react';
+import {ArrowUpRight} from 'lucide-react';
+import SectionTitle from '../components/SectionTitle';
+const skills=['Graphic & Visual Design','Social Media Posters & Carousels','Interior & Promotional Posters','Photo Retouching & Editing','Photography & Colour Grading'];
+const tools=[['Ps','Adobe Photoshop','Retouching · Compositing · Design'],['Ai','Adobe Illustrator','Vector · Layout · Illustration'],['Lr','Adobe Lightroom','Colour · Tone · Photography']];
+export default function Expertise(){return <section className="expertise-section" id="expertise"><div className="section-shell"><SectionTitle eyebrow="03 / THE CRAFT & THE TOOLS" title="Creative thinking." italic="Precise execution." description="A mix of visual instinct, thoughtful design and the right tools to bring each idea to life."/><div className="expertise-grid"><div><span className="eyebrow">WHAT I DO</span>{skills.map((s,i)=><div className="skill-row" key={s}><small>0{i+1}</small><h3>{s}</h3><ArrowUpRight size={18}/></div>)}</div><div className="tools-card"><span className="eyebrow">TOOLS I WORK WITH</span>{tools.map(([short,name,desc])=><div className="tool-row" key={short}><b>{short}</b><div><strong>{name}</strong><small>{desc}</small></div></div>)}<p>Tools are only part of the process. The idea always comes first.</p></div></div></div></section>}
